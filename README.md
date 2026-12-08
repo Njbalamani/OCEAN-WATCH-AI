@@ -23,23 +23,42 @@ platform. It is built **integrity-first**: AI outputs are stored as *unverified 
 
 ## 📚 Table of Contents
 
-- [Key Features](#-key-features)
-- [System Architecture](#-system-architecture)
-- [Data Flow](#-data-flow)
-- [Database Schema](#-database-schema)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [Prerequisites](#-prerequisites)
-- [Installation](#-installation)
-- [Environment Variables](#-environment-variables)
-- [Running the Application](#-running-the-application)
-- [Default Development Users](#-default-development-users)
-- [API Reference](#-api-reference)
-- [Testing](#-testing)
-- [AI Models & Data Integrity](#-ai-models--data-integrity)
-- [Security](#-security)
-- [Roadmap](#-roadmap)
-- [License](#-license)
+**Overview**
+- [✨ Key Features](#-key-features)
+
+**Architecture**
+- [🏗️ System Architecture](#-system-architecture)
+- [🔄 Data Flow](#-data-flow)
+- [🗄️ Database Schema](#-database-schema)
+
+**Stack & Layout**
+- [🧰 Tech Stack](#-tech-stack)
+- [📁 Project Structure](#-project-structure)
+
+**Getting Started**
+- [✅ Prerequisites](#-prerequisites)
+- [🚀 Installation](#-installation)
+  - [1. Clone the repository](#1-clone-the-repository)
+  - [2. Backend setup](#2-backend-setup)
+  - [3. Frontend setup](#3-frontend-setup)
+- [🔧 Environment Variables](#-environment-variables)
+
+**Usage**
+- [▶️ Running the Application](#-running-the-application)
+  - [Backend](#backend)
+  - [Frontend](#frontend)
+  - [Production build](#production-build)
+- [👤 Default Development Users](#-default-development-users)
+
+**Reference**
+- [🔌 API Reference](#-api-reference)
+- [🧪 Testing](#-testing)
+- [🤖 AI Models & Data Integrity](#-ai-models--data-integrity)
+- [🔐 Security](#-security)
+
+**Project Info**
+- [🗺️ Roadmap](#-roadmap)
+- [📄 License](#-license)
 
 ---
 
